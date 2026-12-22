@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Village, My Identity | Voice Book</title>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><button data-go="home" class="logo">Sampun Village</button>
+<button data-go="toc">Daftar isi</button>
+<input id="q" type="search" placeholder="Cari di buku" aria-label="Cari di buku">
+<button id="smaller" aria-label="Perkecil huruf">A−</button><button id="bigger" aria-label="Perbesar huruf">A+</button>
+<button id="theme">Gelap</button><div id="bar"></div></header>
+<div id="results" hidden></div>
+<main>
+<section id="home" class="view"><img class="cover" src="images/cover.jpg" alt="Sampul: My Village, My Identity">
+<div><h1>My Village, My Identity</h1><p>Hesron Paniel, NIM 2691471030</p><p lang="en" id="desc"></p><p id="stats"></p>
+<button id="start" class="primary">Mulai membaca</button> <button id="listen">Dengarkan</button></div></section>
+<section id="toc" class="view" hidden><h2>Daftar isi</h2><p id="pct"></p><ol id="list"></ol></section>
+<section id="reader" class="view" hidden><article id="page" lang="en"></article>
+<nav><button id="prevCh">Bab sebelumnya</button><button data-go="toc">Daftar isi</button><button id="nextCh">Bab berikutnya</button></nav></section>
+</main>
+<footer id="player" hidden aria-label="Pemutar narasi">
+<input id="seek" type="range" min="0" value="0" aria-label="Posisi narasi dalam bab">
+<div class="now"><strong id="now"></strong><span id="status" aria-live="polite"></span></div>
+<div class="ctl"><button id="back" aria-label="Paragraf sebelumnya">⏮</button><button id="play" class="primary">Play</button><button id="stop">Stop</button><button id="fwd" aria-label="Paragraf berikutnya">⏭</button></div>
+<div class="opt"><select id="rate" aria-label="Kecepatan"><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2x</option></select>
+<select id="voice" aria-label="Suara"></select></div>
+</footer>
+<script src="script.js"></script></body></html>
